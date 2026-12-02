@@ -1,0 +1,15 @@
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\bin\Debug\net10.0\Uppgift5.2.exe
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\bin\Debug\net10.0\Uppgift5.2.deps.json
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\bin\Debug\net10.0\Uppgift5.2.runtimeconfig.json
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\bin\Debug\net10.0\Uppgift5.2.dll
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\bin\Debug\net10.0\Uppgift5.2.pdb
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\obj\Debug\net10.0\Uppgift5.2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\obj\Debug\net10.0\Uppgift5.2.AssemblyInfoInputs.cache
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\obj\Debug\net10.0\Uppgift5.2.AssemblyInfo.cs
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\obj\Debug\net10.0\Uppgift5.2.csproj.CoreCompileInputs.cache
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\obj\Debug\net10.0\Uppgift5.2.dll
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\obj\Debug\net10.0\refint\Uppgift5.2.dll
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\obj\Debug\net10.0\Uppgift5.2.pdb
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\obj\Debug\net10.0\Uppgift5.2.genruntimeconfig.cache
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\obj\Debug\net10.0\ref\Uppgift5.2.dll
+C:\Users\kebo09001\Documents\GitHub\Kapitel5-Uppgifter\Uppgift5.2\Uppgift5.2\obj\Debug\net10.0\Uppgift5.2.csproj.Up2Date

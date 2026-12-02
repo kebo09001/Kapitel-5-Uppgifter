@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kebo09001\\Documents\\GitHub\\Kapitel5-Uppgifter\\Uppgift5.10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE8BAFC-9273-4E9B-B8B0-B57C2C4503F2}|Uppgift5.10\\Uppgift5.10.csproj|c:\\users\\kebo09001\\documents\\github\\kapitel5-uppgifter\\uppgift5.10\\uppgift5.10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AE8BAFC-9273-4E9B-B8B0-B57C2C4503F2}|Uppgift5.10\\Uppgift5.10.csproj|solutionrelative:uppgift5.10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kebo09001\\Documents\\GitHub\\Kapitel5-Uppgifter\\Uppgift5.10\\Uppgift5.10\\Program.cs",
+              "RelativeDocumentMoniker": "Uppgift5.10\\Program.cs",
+              "ToolTip": "C:\\Users\\kebo09001\\Documents\\GitHub\\Kapitel5-Uppgifter\\Uppgift5.10\\Uppgift5.10\\Program.cs",
+              "RelativeToolTip": "Uppgift5.10\\Program.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:46:57.441Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
